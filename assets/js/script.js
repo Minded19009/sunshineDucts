@@ -13,14 +13,21 @@ requestAnimationFrame(raf);
 // Home Sec Three Swiper:
 const secThreeSwiper = new Swiper('.secThreeSwiper', {
     slidesPerView: 1,
+    spaceBetween: 24,
+    grabCursor: true,
     loop: true,
-    spaceBetween: 48,
-    speed: 2000,
 
-    autoplay: {
-        delay: 3000,
+    breakpoints: {
+        768: {
+            slidesPerView: 2,
+            spaceBetween: 24,
+        },
+        1200: {
+            slidesPerView: 3,
+            spaceBetween: 24,
+        }
     }
-})
+});
 
 // Home Sec Five Swiper:
 const secFiveSwiper = new Swiper('.secFiveSwiper', {

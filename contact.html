@@ -115,7 +115,8 @@
                         <div class="col-12 col-lg-5">
                             <div class="d-flex flex-column align-items-center align-items-sm-start justify-content-center">
                                 <div class="d-flex flex-row align-items-center justify-content-center gap-2 mb-2"><span class="badgeCircle"></span><span class="font-pri text-black fw-semibold fs-6 text-uppercase">Contact us</span></div>
-                                <h2 class="mb-4 mb-sm-5 font-pri text-black display-6 fw-bold text-capitalize text-center text-sm-start">Get in touch for fast, reliable duct and HVAC cleaning</h2>
+                                <h2 class="mb-4 mb-sm-5 font-pri text-black display-6 fw-bold text-capitalize text-center text-sm-start">Get In Touch For Professional Cleaning Services Across The USA</h2>
+                                <p class="mb-4 font-sec color-para fs-6 text-center text-sm-start">Have questions or need professional cleaning for your home or business? Sunshine Ducts is here to help. Contact our team today for reliable service, clear estimates, and assistance with your cleaning needs.</p>
                                 <div class="d-flex flex-column align-items-center align-items-sm-start justify-content-center w-100 bg-black p-5 rounded-4">
                                     <div class="d-flex flex-column align-items-center align-items-sm-start justify-content-center mb-5">
                                         <span class="font-pri fs-4 fw-bold text-white mb-3"><svg class="me-2" xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256"><path d="M222.37,158.46l-47.11-21.11-.13-.06a16,16,0,0,0-15.17,1.4,8.12,8.12,0,0,0-.75.56L134.87,160c-15.42-7.49-31.34-23.29-38.83-38.51l20.78-24.71c.2-.25.39-.5.57-.77a16,16,0,0,0,1.32-15.06l0-.12L97.54,33.64a16,16,0,0,0-16.62-9.52A56.26,56.26,0,0,0,32,80c0,79.4,64.6,144,144,144a56.26,56.26,0,0,0,55.88-48.92A16,16,0,0,0,222.37,158.46ZM176,208A128.14,128.14,0,0,1,48,80,40.2,40.2,0,0,1,82.87,40a.61.61,0,0,0,0,.12l21,47L83.2,111.86a6.13,6.13,0,0,0-.57.77,16,16,0,0,0-1,15.7c9.06,18.53,27.73,37.06,46.46,46.11a16,16,0,0,0,15.75-1.14,8.44,8.44,0,0,0,.74-.56L168.89,152l47,21.05h0s.08,0,.11,0A40.21,40.21,0,0,1,176,208Z"></path></svg>Contact</span>
@@ -127,7 +128,7 @@
                                     </div>
                                     <div class="d-flex flex-column align-items-center align-items-sm-start justify-content-center">
                                         <span class="font-pri fs-4 fw-bold text-white mb-3"><svg class="me-2" xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256"><path d="M237.33,106.21,61.41,41l-.16-.05A16,16,0,0,0,40.9,61.25a1,1,0,0,0,.05.16l65.26,175.92A15.77,15.77,0,0,0,121.28,248h.3a15.77,15.77,0,0,0,15-11.29l.06-.2,21.84-78,78-21.84.2-.06a16,16,0,0,0,.62-30.38ZM149.84,144.3a8,8,0,0,0-5.54,5.54L121.3,232l-.06-.17L56,56l175.82,65.22.16.06Z"></path></svg>Service Area</span>
-                                        <p class="hoverPrimary font-sec fw-medium text-white fs-6 text-center text-sm-start mb-0">Serving selected communities across the United States. Contact us to confirm availability in your area.</p>
+                                        <p class="hoverPrimary font-sec fw-medium text-white fs-6 text-center text-sm-start mb-0">Serving Homeowners And Businesses Across The USA. Contact Us With Your City And ZIP Code To Confirm Service Availability In Your Area.</p>
                                     </div>
                                 </div>
                             </div>
@@ -135,30 +136,61 @@
                         <div class="col-12 col-lg-7">
                             <div class="d-flex flex-column align-items-center align-items-sm-start justify-content-center border border-1 p-4 p-sm-5 rounded-4 h-100" style="border-color: #00000033 !important;">
                                 <h2 class="font-pri fw-semibold text-black text-capitalize mb-5 text-center text-sm-start">Send us a message</h2>
-                                <form class="contactForm" action="contact.php" method="POST" novalidate>
+                                <form class="contactForm" action="contact.php" method="POST">
                                     <div class="row g-4">
                                         <div class="col-12 col-md-6">
                                             <label for="contactFirstName" class="visually-hidden">First Name</label>
-                                            <input type="text" class="form-control contactInput font-sec" id="contactFirstName" name="firstName" placeholder="First Name" autocomplete="given-name" required>
+                                            <input type="text" class="form-control contactInput font-sec" id="contactFirstName" name="firstName" placeholder="First Name" autocomplete="given-name" maxlength="100" required>
                                         </div>
                                         <div class="col-12 col-md-6">
                                             <label for="contactLastName" class="visually-hidden">Last Name</label>
-                                            <input type="text" class="form-control contactInput font-sec" id="contactLastName" name="lastName" placeholder="Last Name" autocomplete="family-name" required>
+                                            <input type="text" class="form-control contactInput font-sec" id="contactLastName" name="lastName" placeholder="Last Name" autocomplete="family-name" maxlength="100" required>
                                         </div>
                                         <div class="col-12 col-md-6">
-                                            <label for="contactPhone" class="visually-hidden">Phone</label>
-                                            <input type="tel" class="form-control contactInput font-sec" id="contactPhone" name="phone" placeholder="Phone" autocomplete="tel" required>
+                                            <label for="contactPhone" class="visually-hidden">Phone Number</label>
+                                            <input type="tel" class="form-control contactInput font-sec" id="contactPhone" name="phone" placeholder="Phone Number" autocomplete="tel" maxlength="30" required>
                                         </div>
                                         <div class="col-12 col-md-6">
-                                            <label for="contactEmail" class="visually-hidden">Email</label>
-                                            <input type="email" class="form-control contactInput font-sec" id="contactEmail" name="email" placeholder="Email" autocomplete="email" required>
+                                            <label for="contactZipCode" class="visually-hidden">ZIP Code</label>
+                                            <input type="text" class="form-control contactInput font-sec" id="contactZipCode" name="zipCode" placeholder="ZIP Code" autocomplete="postal-code" maxlength="10" required>
+                                        </div>
+                                        <div class="col-12">
+                                            <label for="contactService" class="visually-hidden">Select Your Service</label>
+                                            <select class="form-select contactInput font-sec" id="contactService" name="service" required>
+                                                <option value="" selected disabled>Select Your Service</option>
+                                                <option value="Air Duct Cleaning">Air Duct Cleaning</option>
+                                                <option value="Dryer Vent Cleaning">Dryer Vent Cleaning</option>
+                                                <option value="Furnace Cleaning">Furnace Cleaning</option>
+                                                <option value="AC Coil Cleaning">AC Coil Cleaning</option>
+                                                <option value="Chimney Cleaning">Chimney Cleaning</option>
+                                                <option value="Other">Other</option>
+                                            </select>
                                         </div>
                                         <div class="col-12">
                                             <label for="contactMessage" class="visually-hidden">Message</label>
-                                            <textarea class="form-control contactInput contactTextarea font-sec" id="contactMessage" name="message" rows="6" placeholder="Message" required></textarea>
+                                            <textarea class="form-control contactInput contactTextarea font-sec" id="contactMessage" name="message" rows="6" placeholder="Message" maxlength="5000" required></textarea>
+                                        </div>
+                                        <!-- Hidden honeypot: real visitors should leave it empty. -->
+                                        <div class="visually-hidden" aria-hidden="true">
+                                            <label for="contactWebsite">Website</label>
+                                            <input type="text" id="contactWebsite" name="website" tabindex="-1" autocomplete="off">
+                                        </div>
+                                        <div class="col-12">
+                                            <div class="border rounded-3 p-3" style="border-color:#00000033 !important;">
+                                                <div class="d-flex flex-wrap align-items-center justify-content-between gap-2 mb-2">
+                                                    <label for="contactCaptcha" class="font-pri fw-semibold text-black mb-0">Security check: <span id="contactCaptchaQuestion">Loading question...</span></label>
+                                                    <button id="contactCaptchaRefresh" type="button" class="btn btn-sm btn-outline-secondary">New question</button>
+                                                </div>
+                                                <input type="number" inputmode="numeric" min="0" max="99" step="1" class="form-control contactInput font-sec" id="contactCaptcha" name="captchaAnswer" placeholder="Your answer" aria-describedby="contactCaptchaHelp" required>
+                                                <small id="contactCaptchaHelp" class="font-sec color-para">Answer this simple question to prevent automated spam.</small>
+                                                <input type="hidden" name="captchaToken" id="contactCaptchaToken" value="">
+                                            </div>
                                         </div>
                                         <div class="col-12">
                                             <button type="submit" class="w-100 primaryBtn bg-pri text-white border-0 font-pri"><span class="btnText">Send Message</span></button>
+                                        </div>
+                                        <div class="col-12">
+                                            <div id="contactFormStatus" class="font-sec" role="status" aria-live="polite"></div>
                                         </div>
                                     </div>
                                 </form>
@@ -173,50 +205,133 @@
     <footer>
         <div class="container-fluid bg-black pt-5 pb-3">
             <div class="container-lg wrapper">
-                <div class="row gy-5 justify-content-lg-between">
-                    <div class="col-12 col-lg-5">
-                        <div class="d-flex flex-column align-items-start justify-content-center">
-                            <div class="d-flex flex-row align-items-center justify-content-start gap-3 mb-4">
+                <div class="row gy-5 justify-content-lg-between align-items-center">
+
+                    <div class="col-12 col-xl-4">
+                        <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center">
+
+                            <div class="d-flex flex-row align-items-center justify-content-start gap-3 mb-3">
                                 <img src="assets/content/logo/brandmark.svg" alt="Sunshine Ducts logo" height="75px" width="auto">
                                 <h2 class="mb-0 font-pri fw-bold fs-4 text-white text-uppercase">Sunshine Ducts</h2>
                             </div>
-                            <p class="mb-4 font-sec text-white fs-5">Professional duct, vent, furnace, AC, and dryer vent cleaning services for homes and businesses across the USA. Cleaner air starts with a cleaner system.</p>
+
+                            <p class="mb-3 font-pri fw-semibold text-white fs-6">Professional Cleaning. Reliable Service. Better Living.</p>
+
+                            <p class="mb-4 font-sec text-white text-center text-xl-start fs-6">Sunshine Ducts provides professional air duct, dryer vent, furnace, AC coil, and chimney cleaning services for residential and commercial properties across the USA. Our focus is on quality workmanship, dependable service, and clear communication. We help keep your home systems clean and properly maintained.</p>
+
+                            <h3 class="mb-3 fs-6 font-pri text-white fw-bold">Follow Us</h3>
+
                             <div class="d-flex flex-row align-items-center justify-content-start gap-2">
-                                <a href="javascript:void(0)" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"></path></svg></a>
-                                <a href="javascript:void(0)" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"></path></svg></a>
-                                <a href="javascript:void(0)" aria-label="Pinterest"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256"><path d="M224,112c0,22.57-7.9,43.2-22.23,58.11C188.39,184,170.25,192,152,192c-17.88,0-29.82-5.86-37.43-12l-10.78,45.82A8,8,0,0,1,96,232a8.24,8.24,0,0,1-1.84-.21,8,8,0,0,1-6-9.62l32-136a8,8,0,0,1,15.58,3.66l-16.9,71.8C122,166,131.3,176,152,176c27.53,0,56-23.94,56-64A72,72,0,1,0,73.63,148a8,8,0,0,1-13.85,8A88,88,0,1,1,224,112Z"></path></svg></a>
-                                <a href="javascript:void(0)" aria-label="X (Twitter)"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256"><path d="M214.75,211.71l-62.6-98.38,61.77-67.95a8,8,0,0,0-11.84-10.76L143.24,99.34,102.75,35.71A8,8,0,0,0,96,32H48a8,8,0,0,0-6.75,12.3l62.6,98.37-61.77,68a8,8,0,1,0,11.84,10.76l58.84-64.72,40.49,63.63A8,8,0,0,0,160,224h48a8,8,0,0,0,6.75-12.29ZM164.39,208,62.57,48h29L193.43,208Z"></path></svg></a>
+
+                                <a href="javascript:void(0)" aria-label="Facebook">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256">
+                                        <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"></path>
+                                    </svg>
+                                </a>
+
+                                <a href="javascript:void(0)" aria-label="Instagram">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256">
+                                        <path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80a40,40,0,0,1,40-40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"></path>
+                                    </svg>
+                                </a>
+
+                                <a href="javascript:void(0)" aria-label="Pinterest">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256">
+                                        <path d="M224,112c0,22.57-7.9,43.2-22.23,58.11C188.39,184,170.25,192,152,192c-17.88,0-29.82-5.86-37.43-12l-10.78,45.82A8,8,0,0,1,96,232a8.24,8.24,0,0,1-1.84-.21,8,8,0,0,1-6-9.62l32-136a8,8,0,0,1,15.58,3.66l-16.9,71.8C122,166,131.3,176,152,176c27.53,0,56-23.94,56-64A72,72,0,1,0,73.63,148a8,8,0,0,1-13.85,8A88,88,0,1,1,224,112Z"></path>
+                                    </svg>
+                                </a>
+
                             </div>
                         </div>
                     </div>
-                    <div class="col-12 col-lg-5">
-                        <div class="row align-items-start gy-5">
-                            <div class="col-12 col-lg-6">
-                                <div class="d-flex flex-column align-items-start justify-content-center">
+
+                    <div class="col-12 col-xl-7">
+                        <div class="row align-items-xl-start gy-5">
+
+                            <div class="col-12 col-sm-6 col-lg-3">
+                                <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center">
+
                                     <h3 class="mb-4 fs-5 font-pri text-white fw-bold">Quick Links</h3>
-                                    <div class="d-flex flex-column align-items-start justify-content-center gap-3">
+
+                                    <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center gap-3">
                                         <a href="index.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Home</a>
-                                        <a href="about.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">About</a>
-                                        <a href="services.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Services</a>
-                                        <a href="contact.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Contact</a>
+
+                                        <a href="about.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">About Us</a>
+
+                                        <a href="services.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Our Services</a>
+
+                                        <a href="states.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Service Areas</a>
+
+                                        <a href="contact.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Contact Us</a>
                                     </div>
+
                                 </div>
                             </div>
-                            <div class="col-12 col-lg-6">
-                                <div class="d-flex flex-column align-items-start justify-content-center">
-                                    <h3 class="mb-4 fs-5 font-pri text-white fw-bold">Contact</h3>
-                                    <div class="d-flex flex-column align-items-start justify-content-center gap-3">
-                                        <a href="tel:+18172257527" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">(817) 225-7527</a>
-                                        <a href="mailto:infosunshineducts@gmail.com" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">infosunshineducts@gmail.com</a>
+
+                            <div class="col-12 col-sm-6 col-lg-4">
+                                <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center">
+
+                                    <h3 class="mb-4 fs-5 font-pri text-white fw-bold">Our Services</h3>
+
+                                    <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center gap-3">
+                                        <a href="air-duct-cleaning.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Air Duct Cleaning</a>
+
+                                        <a href="dryer-vent-cleaning.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Dryer Vent Cleaning</a>
+
+                                        <a href="furnace-cleaning.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Furnace Cleaning</a>
+
+                                        <a href="ac-coil-cleaning.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">AC Coil Cleaning</a>
+
+                                        <a href="chimney-cleaning.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Chimney Cleaning</a>
                                     </div>
+
                                 </div>
                             </div>
+
+                            <div class="col-12 col-lg-5">
+                                <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center">
+
+                                    <h3 class="mb-4 fs-5 font-pri text-white fw-bold">Contact Us</h3>
+
+                                    <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center gap-3">
+
+                                        <div class="d-flex flex-column align-items-center align-items-xl-start gap-1">
+                                            <span class="font-pri text-white fw-semibold fs-6">Phone:</span>
+                                            <a href="tel:+18172257527" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">(817) 225-7527</a>
+                                        </div>
+
+                                        <div class="d-flex flex-column align-items-center align-items-xl-start gap-1 w-100">
+                                            <span class="font-pri text-white fw-semibold fs-6">Email:</span>
+                                            <a href="mailto:infosunshineducts@gmail.com" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks text-break">infosunshineducts@gmail.com</a>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+
                         </div>
                     </div>
+
                 </div>
             </div>
-            <div class="container-lg wrapper p-0">
-                <p class="border-top border-white border-1 pt-3 mt-3 mb-0 font-sec text-white fw-medium text-center">Copyright © 2026 <a href="index.html" class="text-decoration-none text-white footerLinks">Sunshine Ducts</a>. All Rights Reserved. Powered by <a href="https://vyrux.agency/" class="text-decoration-none text-white fw-bold footerLinks">Vyrux.</a></p>
+
+            <div class="container-lg wrapper">
+                <div class="border-top border-white border-1 pt-3 mt-5">
+
+                    <div class="d-flex flex-column flex-lg-row align-items-center justify-content-lg-between gap-2 text-center">
+
+                        <p class="mb-0 font-sec text-white fw-medium">
+                            &copy; 2026 <a href="index.html" class="text-decoration-none text-white footerLinks">Sunshine Ducts</a>. All Rights Reserved. Powered by <a href="http://vyrux.agency/" class="text-decoration-none text-white footerLinks">Vyrux</a>.
+                        </p>
+
+                        <p class="mb-0 font-sec text-white opacity-75">
+                            Professional Cleaning Services Across the USA.
+                        </p>
+
+                    </div>
+
+                </div>
             </div>
         </div>
     </footer>
@@ -229,6 +344,86 @@
 
     <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-- Contact form AJAX submission + server-validated CAPTCHA -->
+    <script>
+        (() => {
+            const form = document.querySelector('.contactForm');
+            const status = document.getElementById('contactFormStatus');
+            const captchaQuestion = document.getElementById('contactCaptchaQuestion');
+            const captchaToken = document.getElementById('contactCaptchaToken');
+            const captchaAnswer = document.getElementById('contactCaptcha');
+            const refresh = document.getElementById('contactCaptchaRefresh');
+            if (!form || !status || !captchaQuestion || !captchaToken || !captchaAnswer) return;
+            const button = form.querySelector('button[type="submit"]');
+            button.disabled = true;
+
+            async function loadCaptcha() {
+                button.disabled = true;
+                captchaToken.value = '';
+                captchaAnswer.value = '';
+                captchaQuestion.textContent = 'Loading question...';
+                try {
+                    const response = await fetch('contact.php?challenge=1', {
+                        method: 'GET',
+                        cache: 'no-store',
+                        credentials: 'same-origin',
+                        headers: { 'Accept': 'application/json' }
+                    });
+                    const data = await response.json();
+                    if (!response.ok || data.status !== 'success' || !data.question || !data.token) {
+                        throw new Error(data.message || 'Security check is unavailable.');
+                    }
+                    captchaQuestion.textContent = data.question;
+                    captchaToken.value = data.token;
+                    status.textContent = '';
+                    button.disabled = false;
+                } catch (error) {
+                    captchaQuestion.textContent = 'Unavailable';
+                    status.className = 'font-sec text-danger';
+                    status.textContent = 'Could not load the security check. Please refresh the page or call us.';
+                }
+            }
+            refresh.addEventListener('click', loadCaptcha);
+            form.addEventListener('submit', async (event) => {
+                event.preventDefault();
+                event.stopImmediatePropagation();
+                if (!form.reportValidity() || !captchaToken.value) return;
+                button.disabled = true;
+                refresh.disabled = true;
+                status.className = 'font-sec color-para';
+                status.textContent = 'Sending your message...';
+                let sent = false;
+                try {
+                    const response = await fetch(form.action, {
+                        method: 'POST',
+                        body: new FormData(form),
+                        credentials: 'same-origin',
+                        headers: { 'Accept': 'application/json' }
+                    });
+                    const data = await response.json();
+                    if (!response.ok || data.status !== 'success') {
+                        throw new Error(data.message || 'Unable to send your message.');
+                    }
+                    sent = true;
+                    form.reset();
+                    status.className = 'font-sec text-success';
+                    status.textContent = data.message;
+                } catch (error) {
+                    status.className = 'font-sec text-danger';
+                    status.textContent = error.message || 'Unable to send your message. Please call us directly.';
+                } finally {
+                    refresh.disabled = false;
+                    await loadCaptcha();
+                    if (sent) {
+                        status.className = 'font-sec text-success';
+                        status.textContent = 'Thank you! Your message has been submitted.';
+                    }
+                }
+            }, true);
+            loadCaptcha();
+        })();
+    </script>
 
     <!-- Website JS -->
     <script src="assets/js/script.js"></script>

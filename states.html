@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Service Areas | Sunshine Ducts</title>
-    <meta name="description" content="Sunshine Ducts provides professional duct, vent, and HVAC cleaning services across selected communities in the USA. Find your state and confirm service availability.">
+    <meta name="description" content="Sunshine Ducts provides professional duct, vent, and HVAC cleaning services across the USA. Explore all 50 states and confirm service availability.">
     <meta name="keywords" content="duct cleaning service areas, HVAC cleaning locations, duct cleaning states, Sunshine Ducts coverage">
     <meta name="author" content="Sunshine Ducts">
     <meta name="theme-color" content="#cc3b02">
@@ -14,7 +14,7 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Sunshine Ducts">
     <meta property="og:title" content="Service Areas | Sunshine Ducts">
-    <meta property="og:description" content="Sunshine Ducts provides professional duct, vent, and HVAC cleaning services across selected communities in the USA. Find your state and confirm service availability.">
+    <meta property="og:description" content="Sunshine Ducts provides professional duct, vent, and HVAC cleaning services across the USA. Explore all 50 states and confirm service availability.">
     <meta property="og:url" content="https://sunshineducts.com/states.html">
     <meta property="og:image" content="https://sunshineducts.com/assets/content/img/hero-bg-img.webp">
     <meta property="og:locale" content="en_US">
@@ -22,7 +22,7 @@
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Service Areas | Sunshine Ducts">
-    <meta name="twitter:description" content="Sunshine Ducts provides professional duct, vent, and HVAC cleaning services across selected communities in the USA. Find your state and confirm service availability.">
+    <meta name="twitter:description" content="Sunshine Ducts provides professional duct, vent, and HVAC cleaning services across the USA. Explore all 50 states and confirm service availability.">
     <meta name="twitter:image" content="https://sunshineducts.com/assets/content/img/hero-bg-img.webp">
 
     <!-- Canonical -->
@@ -44,6 +44,42 @@
     
     <!-- Swiper CSS -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+
+    <style>
+/* Service Areas map & coverage — fully scoped to this section */
+#secFive .coverageReferencePanel{max-width:1050px;background:#fff;border:1px solid #ececec;border-radius:22px;padding:24px 28px 27px;box-shadow:0 16px 48px rgba(13,27,39,.055)}
+#secFive .coverageGeoShell{position:relative;border-radius:17px;overflow:hidden;background:#102d46;min-height:280px}
+#secFive .coverageGeoMap{width:100%;min-height:280px;line-height:0}
+#secFive .coverageGeoMap svg{display:block;width:100%;height:auto;max-height:600px}
+#secFive .coverageGeoMap .state-shape{fill:#cb4a23;stroke:#853717;stroke-width:1.3;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill .15s ease}
+#secFive .coverageGeoMap .state-shape:hover,#secFive .coverageGeoMap .state-shape.is-selected{fill:#ef8b51;stroke:#ffe4c7;stroke-width:2.2;outline:none}
+#secFive .coverageGeoMap .state-shape:focus-visible{fill:#ef8b51;stroke:#fff;stroke-width:3}
+#secFive .coverageGeoMap .state-label{pointer-events:none;text-anchor:middle;dominant-baseline:middle;fill:#fff;font-family:Arial,sans-serif;font-size:11px;font-weight:700;paint-order:stroke;stroke:#80351a;stroke-width:2px;stroke-linejoin:round}
+#secFive .coverageGeoStatus{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;padding:30px;text-align:center;color:#fff;margin:0;line-height:1.6}
+#secFive .coverageGeoStatus[hidden]{display:none}
+#secFive .coverageSelection{font-size:.94rem;color:#404b55;background:#f7f9fa;border-radius:9px;padding:13px 16px;margin:15px 0 22px}
+#secFive .coverageRegions{border-top:1px solid #eaeaea;padding-top:24px}
+#secFive .coverageRegionRow{border-bottom:1px solid #eaeaea}
+#secFive .coverageRegionToggle{width:100%;padding:16px 0;border:0;background:transparent;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left}
+#secFive .coverageRegionName{font:700 clamp(1.03rem,2vw,1.28rem)/1.4 inherit;color:#171717}
+#secFive .coverageRegionAction{font-size:.88rem;font-weight:700;color:#1e6b49;background:#e5f7ed;border-radius:99px;padding:6px 13px;white-space:nowrap}
+#secFive .coverageRegionToggle[aria-expanded=true] .coverageRegionAction{background:#fce9df;color:#a63817}
+#secFive .coverageRegionToggle:focus-visible{outline:2px solid #cc3b02;outline-offset:3px}
+#secFive .coverageRegionContent{padding:0 0 16px}
+#secFive .coverageRegionContent[hidden]{display:none}
+#secFive .coverageRegionLinks{display:flex;flex-wrap:wrap;gap:8px}
+#secFive .coverageRegionLinks a{font:600 .87rem/1.4 Arial,sans-serif;color:#263844;padding:8px 11px;border-radius:8px;background:#f3f5f6;text-decoration:none}
+#secFive .coverageRegionLinks a:hover,#secFive .coverageRegionLinks a:focus-visible{background:#fce4d8;color:#ad4019}
+#secFive .coverageNote{padding-top:18px}
+#secFive .stateAlphabetGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#secFive .stateListLink{display:flex;flex-direction:column;gap:2px;color:#222;text-decoration:none;padding:12px 14px;border-radius:10px;border:1px solid #e4e4e4;background:#f8f8f8;font:600 .91rem/1.35 Arial,sans-serif;scroll-margin-top:90px}
+#secFive .stateListRegion{color:#777;font-size:.76rem;font-weight:400}
+#secFive .stateListLink:hover,#secFive .stateListLink:focus-visible,#secFive .stateListLink.is-highlighted{border-color:#cc3b02;background:#fff3ec;outline:none}
+#secFive .stateListLink[hidden]{display:none}
+@media(max-width:767px){#secFive .coverageReferencePanel{padding:15px}#secFive .coverageGeoMap .state-label{font-size:12px}#secFive .stateAlphabetGrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){#secFive .coverageRegionName{font-size:1rem}#secFive .coverageRegionAction{font-size:.73rem;padding:6px 8px}}
+</style>
 
     <!-- Website CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
@@ -109,60 +145,60 @@
 
     <main>
         <section id="secTwo">
-            <div class="container-fluid py-5">
-                <div class="container-lg wrapper py-4">
-                    <div class="row g-4 align-items-center mb-5">
-                        <div class="col-12 col-lg-6">
-                            <img src="https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template,q_auto:low,f_auto/dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/supply/customer-app-supply/1677268579541-cfe996.jpeg" alt="Professional duct cleaning service in action" height="350px" class="w-100 object-fit-cover rounded-4">
-                        </div>
-                        <div class="col-12 col-lg-6">
-                            <div class="d-flex flex-column align-items-center align-items-lg-start justify-content-center">
-                                <div class="d-flex flex-row align-items-center justify-content-center gap-2 mb-2"><span class="badgeCircle"></span><span class="font-pri text-black fw-semibold fs-6 text-uppercase">Why choose us</span></div>
-                                <h2 class="mb-3 font-pri text-black display-5 fw-bold text-capitalize text-center text-lg-start">Why homeowners trust Sunshine Ducts</h2>
-                                <p class="font-sec mb-0 color-para text-center text-lg-start">Sunshine Ducts is built on a simple idea: clean systems and honest service. From the first call to the final walkthrough, we focus on doing the job properly, explaining what we find, and treating your home with respect. No upselling, no shortcuts, no surprises — just professional cleaning backed by trained technicians and a clear scope of work.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="row g-4">
-                        <div class="col-12 col-sm-6 col-lg-3">
-                            <div class="d-flex flex-column align-items-start justify-content-center p-3 rounded-3 bgTwo gap-3">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256"><path d="M224,64H176V56a24,24,0,0,0-24-24H104A24,24,0,0,0,80,56v8H32A16,16,0,0,0,16,80V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V80A16,16,0,0,0,224,64ZM96,56a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM224,80v32H192v-8a8,8,0,0,0-16,0v8H80v-8a8,8,0,0,0-16,0v8H32V80Zm0,112H32V128H64v8a8,8,0,0,0,16,0v-8h96v8a8,8,0,0,0,16,0v-8h32v64Z"></path></svg>
-                                <h3 class="mb-0 font-pri fs-6 fw-bold text-black">Trained Technicians</h3>
-                                <p class="mb-0 font-sec color-para fs-6 fw-medium">Every technician on our team is properly trained and background-checked before entering your home.</p>
-                            </div>
-                        </div>
-                        <div class="col-12 col-sm-6 col-lg-3">
-                            <div class="d-flex flex-column align-items-start justify-content-center p-3 rounded-3 bgTwo gap-3">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256"><path d="M224,64H176V56a24,24,0,0,0-24-24H104A24,24,0,0,0,80,56v8H32A16,16,0,0,0,16,80V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V80A16,16,0,0,0,224,64ZM96,56a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM224,80v32H192v-8a8,8,0,0,0-16,0v8H80v-8a8,8,0,0,0-16,0v8H32V80Zm0,112H32V128H64v8a8,8,0,0,0,16,0v-8h96v8a8,8,0,0,0,16,0v-8h32v64Z"></path></svg>
-                                <h3 class="mb-0 font-pri fs-6 fw-bold text-black">Upfront Estimates</h3>
-                                <p class="mb-0 font-sec color-para fs-6 fw-medium">We confirm the scope of work and provide a clear estimate before any cleaning begins.</p>
-                            </div>
-                        </div>
-                        <div class="col-12 col-sm-6 col-lg-3">
-                            <div class="d-flex flex-column align-items-start justify-content-center p-3 rounded-3 bgTwo gap-3">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256"><path d="M224,64H176V56a24,24,0,0,0-24-24H104A24,24,0,0,0,80,56v8H32A16,16,0,0,0,16,80V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V80A16,16,0,0,0,224,64ZM96,56a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM224,80v32H192v-8a8,8,0,0,0-16,0v8H80v-8a8,8,0,0,0-16,0v8H32V80Zm0,112H32V128H64v8a8,8,0,0,0,16,0v-8h96v8a8,8,0,0,0,16,0v-8h32v64Z"></path></svg>
-                                <h3 class="mb-0 font-pri fs-6 fw-bold text-black">Clean, Careful Work</h3>
-                                <p class="mb-0 font-sec color-para fs-6 fw-medium">We protect your floors and work areas, and leave every space the way we found it — only cleaner.</p>
-                            </div>
-                        </div>
-                        <div class="col-12 col-sm-6 col-lg-3">
-                            <div class="d-flex flex-column align-items-start justify-content-center p-3 rounded-3 bgTwo gap-3">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256"><path d="M224,64H176V56a24,24,0,0,0-24-24H104A24,24,0,0,0,80,56v8H32A16,16,0,0,0,16,80V192a16,16,0,0,0,16,16H224a16,16,0,0,0,16-16V80A16,16,0,0,0,224,64ZM96,56a8,8,0,0,1,8-8h48a8,8,0,0,1,8,8v8H96ZM224,80v32H192v-8a8,8,0,0,0-16,0v8H80v-8a8,8,0,0,0-16,0v8H32V80Zm0,112H32V128H64v8a8,8,0,0,0,16,0v-8h96v8a8,8,0,0,0,16,0v-8h32v64Z"></path></svg>
-                                <h3 class="mb-0 font-pri fs-6 fw-bold text-black">Honest Recommendations</h3>
-                                <p class="mb-0 font-sec color-para fs-6 fw-medium">We only recommend the work your system actually needs — never anything more.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+<div class="container-fluid py-5">
+<div class="container-lg wrapper py-4">
+<div class="row g-4 align-items-center mb-5">
+<div class="col-12 col-lg-6">
+<img alt="Professional duct cleaning service in action" class="w-100 object-fit-cover rounded-4" height="350px" src="https://res.cloudinary.com/urbanclap/image/upload/t_high_res_template,q_auto:low,f_auto/dpr_2,fl_progressive:steep,q_auto:low,f_auto,c_limit/images/supply/customer-app-supply/1677268579541-cfe996.jpeg"/>
+</div>
+<div class="col-12 col-lg-6">
+<div class="d-flex flex-column align-items-center align-items-lg-start justify-content-center">
+<div class="d-flex flex-row align-items-center justify-content-center gap-2 mb-2"><span class="badgeCircle"></span><span class="font-pri text-black fw-semibold fs-6 text-uppercase">Service Areas</span></div>
+<h2 class="mb-3 font-pri text-black display-5 fw-bold text-capitalize text-center text-lg-start">Why Customers Across The USA Choose Sunshine Ducts</h2>
+<p class="font-sec mb-0 color-para text-center text-lg-start">Sunshine Ducts is focused on delivering dependable cleaning services with professionalism, care, and attention to detail. We believe every customer deserves clear communication, quality workmanship, and straightforward service. From air duct and dryer vent cleaning to furnace, AC coil, and chimney cleaning, we’re committed to helping homeowners and businesses maintain cleaner systems.</p>
+</div>
+</div>
+</div>
+<div class="row g-4">
+<div class="col-12 col-sm-6 col-lg-3">
+<div class="d-flex flex-column align-items-start justify-content-center p-3 rounded-3 bgTwo gap-3">
+<svg aria-hidden="true" fill="none" height="32" stroke="#cc3b02" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="9"></circle><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"></path></svg>
+<h3 class="mb-0 font-pri fs-6 fw-bold text-black">Nationwide Service</h3>
+<p class="mb-0 font-sec color-para fs-6 fw-medium">We aim to make professional cleaning services accessible to customers across the United States.</p>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+<div class="d-flex flex-column align-items-start justify-content-center p-3 rounded-3 bgTwo gap-3">
+<svg aria-hidden="true" fill="none" height="32" stroke="#cc3b02" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path><path d="m9 12 2 2 4-4"></path></svg>
+<h3 class="mb-0 font-pri fs-6 fw-bold text-black">Professional Service</h3>
+<p class="mb-0 font-sec color-para fs-6 fw-medium">We focus on careful workmanship and attention to detail with every cleaning appointment.</p>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+<div class="d-flex flex-column align-items-start justify-content-center p-3 rounded-3 bgTwo gap-3">
+<svg aria-hidden="true" fill="none" height="32" stroke="#cc3b02" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><rect height="18" rx="2" width="16" x="4" y="3"></rect><path d="M8 8h8M8 12h8M8 16h3"></path><path d="m15 16 2 2 3-3"></path></svg>
+<h3 class="mb-0 font-pri fs-6 fw-bold text-black">Clear Estimates</h3>
+<p class="mb-0 font-sec color-para fs-6 fw-medium">We explain the recommended work and provide clear pricing before the service begins.</p>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+<div class="d-flex flex-column align-items-start justify-content-center p-3 rounded-3 bgTwo gap-3">
+<svg aria-hidden="true" fill="none" height="32" stroke="#cc3b02" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"></path><path d="M7.5 11.5h3l1.3-2 1.4 4 1.3-2h2"></path></svg>
+<h3 class="mb-0 font-pri fs-6 fw-bold text-black">Customer-Focused Approach</h3>
+<p class="mb-0 font-sec color-para fs-6 fw-medium">We respect your home, your time, and your expectations throughout the service process.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
 
         <section id="secThree">
             <div class="container-fluid py-5 bg-black">
                 <div class="container-lg wrapper py-4">
                     <div class="d-flex flex-column align-items-center justify-content-center gap-3 mb-5 pb-5">
                         <div class="d-flex flex-row align-items-center justify-content-center gap-2"><span class="badgeCircle"></span><span class="font-pri text-white fw-semibold fs-6 text-uppercase">Our process</span></div>
-                        <h2 class="mb-0 font-pri text-white display-5 fw-bold text-capitalize text-center">Our simple 3-step process</h2>
+                        <h2 class="mb-0 font-pri text-white display-5 fw-bold text-capitalize text-center">Getting Professional Cleaning Made Simple</h2>
                     </div>
 
                     <div class="row gx-5 gy-4 align-items-start">
@@ -170,21 +206,21 @@
                             <div class="d-flex flex-column align-items-center justify-content-center gap-3">
                                 <span class="statesPageNumber text-white font-pri fs-3 fw-bold">1</span>
                                 <h3 class="font-pri text-white fw-semibold text-uppercase fs-3 mb-0 text-center">Share Your Location</h3>
-                                <p class="mb-0 text-center font-sec text-white opacity-75">Tell us your city, ZIP code, property type, and the service you're considering. This helps us confirm whether we currently serve your area.</p>
+                                <p class="mb-0 text-center font-sec text-white opacity-75">Tell us your city, ZIP code, property type, and the cleaning service you need. Our team will check your location and help confirm service availability in your area.</p>
                             </div>
                         </div>
                         <div class="col-12 col-lg-4">
                             <div class="d-flex flex-column align-items-center justify-content-center gap-3">
                                 <span class="statesPageNumber text-white font-pri fs-3 fw-bold">2</span>
-                                <h3 class="font-pri text-white fw-semibold text-uppercase fs-3 mb-0 text-center">Confirm Coverage &amp; Scope</h3>
-                                <p class="mb-0 text-center font-sec text-white opacity-75">We verify your address is within our service area and discuss the specific work required for your property.</p>
+                                <h3 class="font-pri text-white fw-semibold text-uppercase fs-3 mb-0 text-center">Confirm Service &amp; Get An Estimate</h3>
+                                <p class="mb-0 text-center font-sec text-white opacity-75">We’ll discuss your cleaning requirements, confirm the scope of work, and provide a clear estimate before scheduling. You’ll know what to expect before the job begins.</p>
                             </div>
                         </div>
                         <div class="col-12 col-lg-4">
                             <div class="d-flex flex-column align-items-center justify-content-center gap-3">
                                 <span class="statesPageNumber text-white font-pri fs-3 fw-bold">3</span>
                                 <h3 class="font-pri text-white fw-semibold text-uppercase fs-3 mb-0 text-center">Schedule Your Service</h3>
-                                <p class="mb-0 text-center font-sec text-white opacity-75">Request an estimate and, when availability allows, arrange an appointment at a time that works for you.</p>
+                                <p class="mb-0 text-center font-sec text-white opacity-75">Choose a convenient appointment time that works for you. Our team will arrive as scheduled, complete the agreed cleaning service, and walk you through the work when finished.</p>
                             </div>
                         </div>
                     </div>
@@ -199,11 +235,11 @@
                         <div class="col-12 col-lg-6">
                             <div class="d-flex flex-column align-items-center align-items-lg-start justify-content-center">
                                 <div class="d-flex flex-row align-items-center justify-content-center gap-2 mb-2"><span class="badgeCircle"></span><span class="font-pri text-black fw-semibold fs-6 text-uppercase">Why it matters</span></div>
-                                <h2 class="mb-3 font-pri text-black display-5 fw-bold text-capitalize text-center text-lg-start">How clean ducts support a more efficient home</h2>
+                                <h2 class="mb-3 font-pri text-black display-5 fw-bold text-capitalize text-center text-lg-start">The Difference Professional Cleaning Can Make</h2>
                             </div>
                         </div>
                         <div class="col-12 col-lg-6">
-                            <p class="font-sec color-para fs-6 lh-75 text-center text-lg-start">When dust, lint, and debris build up inside your duct system, your HVAC equipment has to work harder to move air. Regular professional cleaning helps support better airflow and lets your heating and cooling system run the way it was designed to.</p>
+                            <p class="font-sec color-para fs-6 lh-75 text-center text-lg-start">Dust, lint, and debris can gradually collect inside your home’s air ducts and HVAC components. Over time, this buildup may affect airflow and system performance. Professional cleaning helps remove accumulated debris, supports proper airflow, and keeps important parts of your heating and cooling system cleaner.</p>
                         </div>
                     </div>
                     <div class="row gy-4">
@@ -215,22 +251,22 @@
                                 <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-start p-3 py-lg-5 px-lg-4 rounded-4 w-100 homeAnimationBoxes gap-4">
                                     <span class="fs-1 color-pri font-pri fw-bold boxesNumber">01</span>
                                     <div class="d-flex flex-column align-items-start justify-content-center">
-                                        <h3 class="text-start font-pri fs-4 fw-semibold text-black text-capitalize boxesHeading">Better airflow throughout your home</h3>
-                                        <p class="mb-0 text-start fw-normal font-sec fs-6 color-para boxesPara">Removing built-up dust and debris from accessible ductwork helps air move more freely through your system.</p>
+                                        <h3 class="text-start font-pri fs-4 fw-semibold text-black text-capitalize boxesHeading">Improved Airflow Throughout Your Home</h3>
+                                        <p class="mb-0 text-start fw-normal font-sec fs-6 color-para boxesPara">Removing accumulated dust and debris from accessible ductwork helps air circulate more freely through your home’s ventilation system.</p>
                                     </div>
                                 </div>
                                 <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-start p-3 py-lg-5 px-lg-4 rounded-4 w-100 homeAnimationBoxes gap-4">
                                     <span class="fs-1 color-pri font-pri fw-bold boxesNumber">02</span>
                                     <div class="d-flex flex-column align-items-start justify-content-center">
-                                        <h3 class="text-start font-pri fs-4 fw-semibold text-black text-capitalize boxesHeading">Less strain on your HVAC system</h3>
-                                        <p class="mb-0 text-start fw-normal font-sec fs-6 color-para boxesPara">When airflow is restricted, your system has to work harder. Cleaner ducts help reduce that unnecessary strain.</p>
+                                        <h3 class="text-start font-pri fs-4 fw-semibold text-black text-capitalize boxesHeading">Better HVAC System Performance</h3>
+                                        <p class="mb-0 text-start fw-normal font-sec fs-6 color-para boxesPara">Clean ductwork and properly maintained components help reduce airflow restrictions and support your heating and cooling system’s operation.</p>
                                     </div>
                                 </div>
                                 <div class="d-flex flex-column flex-sm-row align-items-start align-items-sm-center justify-content-start p-3 py-lg-5 px-lg-4 rounded-4 w-100 homeAnimationBoxes gap-4">
                                     <span class="fs-1 color-pri font-pri fw-bold boxesNumber">03</span>
                                     <div class="d-flex flex-column align-items-start justify-content-center">
-                                        <h3 class="text-start font-pri fs-4 fw-semibold text-black text-capitalize boxesHeading">A healthier indoor environment</h3>
-                                        <p class="mb-0 text-start fw-normal font-sec fs-6 color-para boxesPara">Reducing accumulated dust in your ductwork is one step toward cleaner air circulating through your home.</p>
+                                        <h3 class="text-start font-pri fs-4 fw-semibold text-black text-capitalize boxesHeading">A Cleaner Indoor Environment</h3>
+                                        <p class="mb-0 text-start fw-normal font-sec fs-6 color-para boxesPara">Professional duct cleaning helps remove built-up dust and debris from your ventilation system, supporting a cleaner indoor environment for your family.</p>
                                     </div>
                                 </div>
                             </div>
@@ -240,87 +276,32 @@
             </div>
         </section>
 
-        <section id="secFive">
-            <div class="container-fluid bg-black py-5">
-                <div class="container-lg wrapper py-4">
-                    <div class="row gy-4 align-items-center">
-                        <div class="col-12 col-lg-6 pe-lg-5">
-                            <img src="assets/content/img/home-sec-nine-left-img.webp" alt="Happy Sunshine Ducts customer at home" class="w-100 h-100 rounded-4">
-                        </div>
-                        <div class="col-12 col-lg-6">
-                            <div class="d-flex flex-column align-items-start justify-content-center mb-4">
-                                <div class="d-flex flex-row align-items-center justify-content-center gap-2 mb-2"><span class="badgeCircle"></span><span class="font-pri text-white fw-semibold fs-6 text-uppercase">Customer reviews</span></div>
-                                <h2 class="mb-3 font-pri text-white display-5 fw-bold text-capitalize text-start maxWidth750">What our customers are saying</h2>
-                            </div>
-                            <div class="swiper testimonialsSwiper">
-                                <div class="swiper-wrapper">
-                                    <div class="swiper-slide">
-                                        <div class="d-flex flex-column align-items-start justify-content-center">
-                                            <div class="d-flex flex-row align-items-center justify-content-start mb-4">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                            </div>
-                                            <p class="font-sec color-para fs-5 fw-semibold mb-5">"I booked Sunshine Ducts after noticing dust building up around my vents. The team arrived on time, walked me through exactly what they'd be doing, and left the place spotless. My system is running quieter now and the air feels noticeably fresher. I'll definitely be using them again."</p>
-                                            <div class="d-flex flex-row align-items-center justify-content-start gap-3">
-                                                <img src="assets/content/img/testimonialSectionImage.webp" alt="Sunshine Ducts customer" class="w-100 h-100 rounded-3">
-                                                <div class="d-flex flex-column align-items-start justify-content-center">
-                                                    <h3 class="font-pri text-white fs-5 fw-semibold">Marcus Reynolds</h3>
-                                                    <p class="mb-0 font-sec color-para fs-5 fw-medium">Homeowner</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="d-flex flex-column align-items-start justify-content-center">
-                                            <div class="d-flex flex-row align-items-center justify-content-start mb-4">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                            </div>
-                                            <p class="font-sec color-para fs-5 fw-semibold mb-5">"What stood out was how upfront they were. They confirmed the scope before starting, showed me what they found, and didn't try to upsell me on anything I didn't need. As a small business owner, I appreciate that kind of honesty. Our office air quality has improved noticeably since the cleaning."</p>
-                                            <div class="d-flex flex-row align-items-center justify-content-start gap-3">
-                                                <img src="assets/content/img/testimonialSectionImage.webp" alt="Sunshine Ducts customer" class="w-100 h-100 rounded-3">
-                                                <div class="d-flex flex-column align-items-start justify-content-center">
-                                                    <h3 class="font-pri text-white fs-5 fw-semibold">Priya Desai</h3>
-                                                    <p class="mb-0 font-sec color-para fs-5 fw-medium">Business Owner</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="d-flex flex-column align-items-start justify-content-center">
-                                            <div class="d-flex flex-row align-items-center justify-content-start mb-4">
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="#cc3b02" stroke="currentColor" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-star"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg>
-                                            </div>
-                                            <p class="font-sec color-para fs-5 fw-semibold mb-5">"We moved into an older home and had no idea when the ducts were last cleaned. Sunshine Ducts did a full inspection first, explained everything they found, and then walked us through the cleaning step by step. The whole experience felt professional and honest from start to finish."</p>
-                                            <div class="d-flex flex-row align-items-center justify-content-start gap-3">
-                                                <img src="assets/content/img/testimonialSectionImage.webp" alt="Sunshine Ducts customer" class="w-100 h-100 rounded-3">
-                                                <div class="d-flex flex-column align-items-start justify-content-center">
-                                                    <h3 class="font-pri text-white fs-5 fw-semibold">Daniel Okafor</h3>
-                                                    <p class="mb-0 font-sec color-para fs-5 fw-medium">Homeowner</p>
-                                                </div>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="swiper-button-prev d-none d-lg-flex"></div>
-                                <div class="swiper-button-next d-none d-lg-flex"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <section id="secFive" aria-labelledby="coverageHeading">
+  <div class="container-fluid py-5 bg-white"><div class="container-lg wrapper py-4">
+    <div class="text-center mx-auto mb-4" style="max-width:850px">
+      <div class="d-flex align-items-center justify-content-center gap-2 mb-2"><span class="badgeCircle"></span><span class="font-pri text-black fw-semibold fs-6 text-uppercase">Our Service Areas</span></div>
+      <h2 id="coverageHeading" class="font-pri text-black display-5 fw-bold mb-3">Serving Homes &amp; Businesses Across All 50 States</h2>
+      <p class="font-sec color-para mb-0">Sunshine Ducts provides professional cleaning solutions across the United States.</p>
+    </div>
+    <div class="coverageReferencePanel mx-auto">
+      <div class="coverageGeoShell">
+        <div id="coverageGeoMap" class="coverageGeoMap" aria-label="Interactive United States state map"></div>
+        <p id="coverageGeoStatus" class="coverageGeoStatus font-sec" role="status">Loading interactive US map…</p>
+      </div>
+      <div id="coverageSelection" class="coverageSelection font-sec" aria-live="polite">Select a state on the map to explore its location and confirm service availability.</div>
+      <div class="coverageRegions">
+        <h3 class="font-pri fw-bold fs-3 text-black mb-3">Explore Our Coverage</h3>
+        <div class="coverageRegionRow"><button type="button" class="coverageRegionToggle" aria-expanded="false" aria-controls="coverageRegion0" data-region="Northeast"><span class="coverageRegionName">Northeast</span><span class="coverageRegionAction">Explore States <span aria-hidden="true">＋</span></span></button><div id="coverageRegion0" class="coverageRegionContent" hidden><div class="coverageRegionLinks"><a href="#state-ct" data-region-state="CT" title="View Connecticut in the alphabetical list">Connecticut</a><a href="#state-me" data-region-state="ME" title="View Maine in the alphabetical list">Maine</a><a href="#state-ma" data-region-state="MA" title="View Massachusetts in the alphabetical list">Massachusetts</a><a href="#state-nh" data-region-state="NH" title="View New Hampshire in the alphabetical list">New Hampshire</a><a href="#state-nj" data-region-state="NJ" title="View New Jersey in the alphabetical list">New Jersey</a><a href="#state-ny" data-region-state="NY" title="View New York in the alphabetical list">New York</a><a href="#state-pa" data-region-state="PA" title="View Pennsylvania in the alphabetical list">Pennsylvania</a><a href="#state-ri" data-region-state="RI" title="View Rhode Island in the alphabetical list">Rhode Island</a><a href="#state-vt" data-region-state="VT" title="View Vermont in the alphabetical list">Vermont</a></div></div></div><div class="coverageRegionRow"><button type="button" class="coverageRegionToggle" aria-expanded="false" aria-controls="coverageRegion1" data-region="Southeast"><span class="coverageRegionName">Southeast</span><span class="coverageRegionAction">Explore States <span aria-hidden="true">＋</span></span></button><div id="coverageRegion1" class="coverageRegionContent" hidden><div class="coverageRegionLinks"><a href="#state-al" data-region-state="AL" title="View Alabama in the alphabetical list">Alabama</a><a href="#state-de" data-region-state="DE" title="View Delaware in the alphabetical list">Delaware</a><a href="#state-fl" data-region-state="FL" title="View Florida in the alphabetical list">Florida</a><a href="#state-ga" data-region-state="GA" title="View Georgia in the alphabetical list">Georgia</a><a href="#state-ky" data-region-state="KY" title="View Kentucky in the alphabetical list">Kentucky</a><a href="#state-md" data-region-state="MD" title="View Maryland in the alphabetical list">Maryland</a><a href="#state-ms" data-region-state="MS" title="View Mississippi in the alphabetical list">Mississippi</a><a href="#state-nc" data-region-state="NC" title="View North Carolina in the alphabetical list">North Carolina</a><a href="#state-sc" data-region-state="SC" title="View South Carolina in the alphabetical list">South Carolina</a><a href="#state-tn" data-region-state="TN" title="View Tennessee in the alphabetical list">Tennessee</a><a href="#state-va" data-region-state="VA" title="View Virginia in the alphabetical list">Virginia</a><a href="#state-wv" data-region-state="WV" title="View West Virginia in the alphabetical list">West Virginia</a></div></div></div><div class="coverageRegionRow"><button type="button" class="coverageRegionToggle" aria-expanded="false" aria-controls="coverageRegion2" data-region="Midwest"><span class="coverageRegionName">Midwest</span><span class="coverageRegionAction">Explore States <span aria-hidden="true">＋</span></span></button><div id="coverageRegion2" class="coverageRegionContent" hidden><div class="coverageRegionLinks"><a href="#state-il" data-region-state="IL" title="View Illinois in the alphabetical list">Illinois</a><a href="#state-in" data-region-state="IN" title="View Indiana in the alphabetical list">Indiana</a><a href="#state-ia" data-region-state="IA" title="View Iowa in the alphabetical list">Iowa</a><a href="#state-ks" data-region-state="KS" title="View Kansas in the alphabetical list">Kansas</a><a href="#state-mi" data-region-state="MI" title="View Michigan in the alphabetical list">Michigan</a><a href="#state-mn" data-region-state="MN" title="View Minnesota in the alphabetical list">Minnesota</a><a href="#state-mo" data-region-state="MO" title="View Missouri in the alphabetical list">Missouri</a><a href="#state-ne" data-region-state="NE" title="View Nebraska in the alphabetical list">Nebraska</a><a href="#state-nd" data-region-state="ND" title="View North Dakota in the alphabetical list">North Dakota</a><a href="#state-oh" data-region-state="OH" title="View Ohio in the alphabetical list">Ohio</a><a href="#state-sd" data-region-state="SD" title="View South Dakota in the alphabetical list">South Dakota</a><a href="#state-wi" data-region-state="WI" title="View Wisconsin in the alphabetical list">Wisconsin</a></div></div></div><div class="coverageRegionRow"><button type="button" class="coverageRegionToggle" aria-expanded="false" aria-controls="coverageRegion3" data-region="Southwest"><span class="coverageRegionName">Southwest</span><span class="coverageRegionAction">Explore States <span aria-hidden="true">＋</span></span></button><div id="coverageRegion3" class="coverageRegionContent" hidden><div class="coverageRegionLinks"><a href="#state-az" data-region-state="AZ" title="View Arizona in the alphabetical list">Arizona</a><a href="#state-nm" data-region-state="NM" title="View New Mexico in the alphabetical list">New Mexico</a><a href="#state-ok" data-region-state="OK" title="View Oklahoma in the alphabetical list">Oklahoma</a><a href="#state-tx" data-region-state="TX" title="View Texas in the alphabetical list">Texas</a></div></div></div><div class="coverageRegionRow"><button type="button" class="coverageRegionToggle" aria-expanded="false" aria-controls="coverageRegion4" data-region="West &amp; Mountain"><span class="coverageRegionName">West &amp; Mountain</span><span class="coverageRegionAction">Explore States <span aria-hidden="true">＋</span></span></button><div id="coverageRegion4" class="coverageRegionContent" hidden><div class="coverageRegionLinks"><a href="#state-ak" data-region-state="AK" title="View Alaska in the alphabetical list">Alaska</a><a href="#state-ar" data-region-state="AR" title="View Arkansas in the alphabetical list">Arkansas</a><a href="#state-ca" data-region-state="CA" title="View California in the alphabetical list">California</a><a href="#state-co" data-region-state="CO" title="View Colorado in the alphabetical list">Colorado</a><a href="#state-hi" data-region-state="HI" title="View Hawaii in the alphabetical list">Hawaii</a><a href="#state-id" data-region-state="ID" title="View Idaho in the alphabetical list">Idaho</a><a href="#state-la" data-region-state="LA" title="View Louisiana in the alphabetical list">Louisiana</a><a href="#state-mt" data-region-state="MT" title="View Montana in the alphabetical list">Montana</a><a href="#state-nv" data-region-state="NV" title="View Nevada in the alphabetical list">Nevada</a><a href="#state-or" data-region-state="OR" title="View Oregon in the alphabetical list">Oregon</a><a href="#state-ut" data-region-state="UT" title="View Utah in the alphabetical list">Utah</a><a href="#state-wa" data-region-state="WA" title="View Washington in the alphabetical list">Washington</a><a href="#state-wy" data-region-state="WY" title="View Wyoming in the alphabetical list">Wyoming</a></div></div></div>
+      </div>
+      <p class="font-sec color-para small mb-0 coverageNote">Service availability depends on your city and ZIP code. Please contact us to confirm coverage for your requested cleaning service.</p>
+    </div>
+    <div class="coverageAllStates mt-5 pt-3" id="allStates">
+      <div class="row align-items-end gy-3 mb-4"><div class="col-12 col-lg-7"><div class="d-flex align-items-center gap-2 mb-2"><span class="badgeCircle"></span><span class="font-pri fw-semibold fs-6 text-black text-uppercase">Find Your State</span></div><h3 class="font-pri text-black fw-bold display-6 mb-0">All 50 States — Alphabetical List</h3></div><div class="col-12 col-lg-5"><label for="stateSearch" class="visually-hidden">Search states</label><input id="stateSearch" class="form-control" type="search" placeholder="Search a state…" autocomplete="off"></div></div>
+      <div id="statesAlphabetList" class="stateAlphabetGrid"><a class="stateListLink" href="contact.html" id="state-al" data-state-code="AL" title="Contact us to confirm availability in Alabama"><span>Alabama</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-ak" data-state-code="AK" title="Contact us to confirm availability in Alaska"><span>Alaska</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-az" data-state-code="AZ" title="Contact us to confirm availability in Arizona"><span>Arizona</span><span class="stateListRegion">Southwest</span></a><a class="stateListLink" href="contact.html" id="state-ar" data-state-code="AR" title="Contact us to confirm availability in Arkansas"><span>Arkansas</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-ca" data-state-code="CA" title="Contact us to confirm availability in California"><span>California</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-co" data-state-code="CO" title="Contact us to confirm availability in Colorado"><span>Colorado</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-ct" data-state-code="CT" title="Contact us to confirm availability in Connecticut"><span>Connecticut</span><span class="stateListRegion">Northeast</span></a><a class="stateListLink" href="contact.html" id="state-de" data-state-code="DE" title="Contact us to confirm availability in Delaware"><span>Delaware</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-fl" data-state-code="FL" title="Contact us to confirm availability in Florida"><span>Florida</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-ga" data-state-code="GA" title="Contact us to confirm availability in Georgia"><span>Georgia</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-hi" data-state-code="HI" title="Contact us to confirm availability in Hawaii"><span>Hawaii</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-id" data-state-code="ID" title="Contact us to confirm availability in Idaho"><span>Idaho</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-il" data-state-code="IL" title="Contact us to confirm availability in Illinois"><span>Illinois</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-in" data-state-code="IN" title="Contact us to confirm availability in Indiana"><span>Indiana</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-ia" data-state-code="IA" title="Contact us to confirm availability in Iowa"><span>Iowa</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-ks" data-state-code="KS" title="Contact us to confirm availability in Kansas"><span>Kansas</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-ky" data-state-code="KY" title="Contact us to confirm availability in Kentucky"><span>Kentucky</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-la" data-state-code="LA" title="Contact us to confirm availability in Louisiana"><span>Louisiana</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-me" data-state-code="ME" title="Contact us to confirm availability in Maine"><span>Maine</span><span class="stateListRegion">Northeast</span></a><a class="stateListLink" href="contact.html" id="state-md" data-state-code="MD" title="Contact us to confirm availability in Maryland"><span>Maryland</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-ma" data-state-code="MA" title="Contact us to confirm availability in Massachusetts"><span>Massachusetts</span><span class="stateListRegion">Northeast</span></a><a class="stateListLink" href="contact.html" id="state-mi" data-state-code="MI" title="Contact us to confirm availability in Michigan"><span>Michigan</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-mn" data-state-code="MN" title="Contact us to confirm availability in Minnesota"><span>Minnesota</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-ms" data-state-code="MS" title="Contact us to confirm availability in Mississippi"><span>Mississippi</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-mo" data-state-code="MO" title="Contact us to confirm availability in Missouri"><span>Missouri</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-mt" data-state-code="MT" title="Contact us to confirm availability in Montana"><span>Montana</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-ne" data-state-code="NE" title="Contact us to confirm availability in Nebraska"><span>Nebraska</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-nv" data-state-code="NV" title="Contact us to confirm availability in Nevada"><span>Nevada</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-nh" data-state-code="NH" title="Contact us to confirm availability in New Hampshire"><span>New Hampshire</span><span class="stateListRegion">Northeast</span></a><a class="stateListLink" href="contact.html" id="state-nj" data-state-code="NJ" title="Contact us to confirm availability in New Jersey"><span>New Jersey</span><span class="stateListRegion">Northeast</span></a><a class="stateListLink" href="contact.html" id="state-nm" data-state-code="NM" title="Contact us to confirm availability in New Mexico"><span>New Mexico</span><span class="stateListRegion">Southwest</span></a><a class="stateListLink" href="contact.html" id="state-ny" data-state-code="NY" title="Contact us to confirm availability in New York"><span>New York</span><span class="stateListRegion">Northeast</span></a><a class="stateListLink" href="contact.html" id="state-nc" data-state-code="NC" title="Contact us to confirm availability in North Carolina"><span>North Carolina</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-nd" data-state-code="ND" title="Contact us to confirm availability in North Dakota"><span>North Dakota</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-oh" data-state-code="OH" title="Contact us to confirm availability in Ohio"><span>Ohio</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-ok" data-state-code="OK" title="Contact us to confirm availability in Oklahoma"><span>Oklahoma</span><span class="stateListRegion">Southwest</span></a><a class="stateListLink" href="contact.html" id="state-or" data-state-code="OR" title="Contact us to confirm availability in Oregon"><span>Oregon</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-pa" data-state-code="PA" title="Contact us to confirm availability in Pennsylvania"><span>Pennsylvania</span><span class="stateListRegion">Northeast</span></a><a class="stateListLink" href="contact.html" id="state-ri" data-state-code="RI" title="Contact us to confirm availability in Rhode Island"><span>Rhode Island</span><span class="stateListRegion">Northeast</span></a><a class="stateListLink" href="contact.html" id="state-sc" data-state-code="SC" title="Contact us to confirm availability in South Carolina"><span>South Carolina</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-sd" data-state-code="SD" title="Contact us to confirm availability in South Dakota"><span>South Dakota</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-tn" data-state-code="TN" title="Contact us to confirm availability in Tennessee"><span>Tennessee</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-tx" data-state-code="TX" title="Contact us to confirm availability in Texas"><span>Texas</span><span class="stateListRegion">Southwest</span></a><a class="stateListLink" href="contact.html" id="state-ut" data-state-code="UT" title="Contact us to confirm availability in Utah"><span>Utah</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-vt" data-state-code="VT" title="Contact us to confirm availability in Vermont"><span>Vermont</span><span class="stateListRegion">Northeast</span></a><a class="stateListLink" href="contact.html" id="state-va" data-state-code="VA" title="Contact us to confirm availability in Virginia"><span>Virginia</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-wa" data-state-code="WA" title="Contact us to confirm availability in Washington"><span>Washington</span><span class="stateListRegion">West &amp; Mountain</span></a><a class="stateListLink" href="contact.html" id="state-wv" data-state-code="WV" title="Contact us to confirm availability in West Virginia"><span>West Virginia</span><span class="stateListRegion">Southeast</span></a><a class="stateListLink" href="contact.html" id="state-wi" data-state-code="WI" title="Contact us to confirm availability in Wisconsin"><span>Wisconsin</span><span class="stateListRegion">Midwest</span></a><a class="stateListLink" href="contact.html" id="state-wy" data-state-code="WY" title="Contact us to confirm availability in Wyoming"><span>Wyoming</span><span class="stateListRegion">West &amp; Mountain</span></a></div>
+      <p class="font-sec color-para small mt-3 mb-0">Choose any state to contact us and confirm service availability in your location.</p>
+    </div>
+  </div></div>
+</section>
 
         <section id="secSix">
             <div class="container-fluid py-5 bg-white">
@@ -329,7 +310,7 @@
                         <div class="col-12 col-lg-6">
                             <div class="d-flex flex-column align-items-center align-items-lg-start justify-content-center">
                                 <div class="d-flex flex-row align-items-center justify-content-center gap-2 mb-2"><span class="badgeCircle"></span><span class="font-pri text-black fw-semibold fs-6 text-uppercase">FAQ</span></div>
-                                <h2 class="mb-4 mb-lg-5 font-pri text-black display-5 fw-bold text-capitalize text-center text-lg-start">Common questions about duct and HVAC cleaning</h2>
+                                <h2 class="mb-4 mb-lg-5 font-pri text-black display-5 fw-bold text-capitalize text-center text-lg-start">Common Questions About Duct And HVAC Cleaning</h2>
                                 <div class="d-flex flex-column align-items-center justify-content-center bg-black rounded-4 p-4" style="width: fit-content !important">
                                     <div class="d-flex flex-row align-items-center justify-content-center gap-3 border-bottom border-dark pb-3">
                                         <svg xmlns="http://www.w3.org/2000/svg" width="40" height="41" viewBox="0 0 40 41" fill="none"><path d="M35 13.2251V23.0001C35 23.8209 34.8383 24.6336 34.5242 25.3919C34.2102 26.1502 33.7498 26.8391 33.1694 27.4195C32.5891 27.9999 31.9001 28.4603 31.1418 28.7743C30.3835 29.0884 29.5708 29.2501 28.75 29.2501H12.5V30.5001C12.503 31.4937 12.899 32.4459 13.6016 33.1485C14.3042 33.8511 15.2564 34.2471 16.25 34.2501H30.6625C30.858 34.2526 31.0504 34.2996 31.225 34.3876L35.6875 36.6126C35.8621 36.7005 36.0545 36.7476 36.25 36.7501C36.4839 36.7499 36.7132 36.685 36.9125 36.5626C37.0926 36.45 37.2411 36.2934 37.3439 36.1075C37.4467 35.9216 37.5004 35.7125 37.5 35.5001V16.7501C37.4978 15.9764 37.2564 15.2223 36.8088 14.5913C36.3613 13.9602 35.7294 13.483 35 13.2251Z" fill="#cc3b02"></path><path d="M32.5 23V8C32.5 7.00544 32.1049 6.05161 31.4017 5.34835C30.6984 4.64509 29.7446 4.25 28.75 4.25H6.25C5.25544 4.25 4.30161 4.64509 3.59835 5.34835C2.89509 6.05161 2.5 7.00544 2.5 8V30.5C2.49991 30.7355 2.56637 30.9663 2.69173 31.1657C2.81708 31.3651 2.99623 31.5251 3.20852 31.6271C3.42082 31.7291 3.65762 31.7691 3.89164 31.7424C4.12566 31.7157 4.34738 31.6235 4.53125 31.4762L10.0962 27.0238C10.3173 26.8469 10.5919 26.7504 10.875 26.75H28.75C29.7446 26.75 30.6984 26.3549 31.4017 25.6517C32.1049 24.9484 32.5 23.9946 32.5 23ZM18.65 20.975C18.5939 21.1301 18.5043 21.271 18.3876 21.3876C18.271 21.5043 18.1301 21.5939 17.975 21.65C17.8253 21.7159 17.6636 21.7499 17.5 21.7499C17.3364 21.7499 17.1747 21.7159 17.025 21.65C16.8699 21.5939 16.729 21.5043 16.6124 21.3876C16.4957 21.271 16.4061 21.1301 16.35 20.975C16.2859 20.8247 16.252 20.6633 16.25 20.5C16.2549 20.1691 16.3843 19.8522 16.6125 19.6125C16.7341 19.5022 16.8736 19.4134 17.025 19.35C17.1741 19.282 17.3361 19.2468 17.5 19.2468C17.6639 19.2468 17.8259 19.282 17.975 19.35C18.1264 19.4134 18.2659 19.5022 18.3875 19.6125C18.6177 19.8509 18.7475 20.1686 18.75 20.5C18.748 20.6633 18.7141 20.8247 18.65 20.975ZM18.8888 16.6C18.8207 16.6408 18.7651 16.6994 18.7279 16.7694C18.6907 16.8394 18.6733 16.9183 18.6775 16.9975C18.6775 17.329 18.5458 17.647 18.3114 17.8814C18.077 18.1158 17.759 18.2475 17.4275 18.2475C17.096 18.2475 16.778 18.1158 16.5436 17.8814C16.3092 17.647 16.1775 17.329 16.1775 16.9975C16.169 16.4239 16.3307 15.8607 16.6422 15.379C16.9537 14.8973 17.4009 14.5188 17.9275 14.2913C18.1904 14.1822 18.4111 13.9914 18.557 13.747C18.7028 13.5027 18.7661 13.2178 18.7373 12.9347C18.7086 12.6516 18.5893 12.3853 18.3973 12.1753C18.2053 11.9652 17.9507 11.8227 17.6713 11.7688C17.3598 11.712 17.0383 11.7673 16.7637 11.9249C16.4891 12.0826 16.2792 12.3324 16.1713 12.63C16.058 12.9396 15.827 13.1918 15.5286 13.3319C15.2302 13.472 14.8885 13.4885 14.578 13.3779C14.2675 13.2673 14.0132 13.0385 13.8705 12.7414C13.7279 12.4442 13.7084 12.1027 13.8163 11.7913C14.0288 11.1903 14.3883 10.6521 14.8619 10.2255C15.3355 9.79885 15.9083 9.4974 16.5281 9.34854C17.1479 9.19967 17.795 9.20812 18.4107 9.3731C19.0264 9.53808 19.5911 9.85437 20.0535 10.2932C20.5158 10.732 20.8611 11.2795 21.0579 11.8857C21.2548 12.492 21.2969 13.1378 21.1806 13.7646C21.0642 14.3913 20.793 14.979 20.3917 15.4742C19.9903 15.9694 19.4715 16.3564 18.8825 16.6H18.8888Z" fill="#cc3b02"></path></svg>
@@ -354,7 +335,7 @@
                                 <div class="accordion-item faqItem">
                                     <h3 class="accordion-header" id="faqHeadingOne">
                                         <button class="accordion-button faqButton collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseOne" aria-expanded="false" aria-controls="faqCollapseOne">
-                                            <span class="faqQuestion font-pri">How often should I have my ducts cleaned?</span>
+                                            <span class="faqQuestion font-pri">How often should I have my air ducts cleaned?</span>
                                             <span class="faqIcon" aria-hidden="true">
                                                 <svg class="faqIconPlus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="#000"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>
                                                 <svg class="faqIconMinus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="#000"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"></path></svg>
@@ -363,7 +344,7 @@
                                     </h3>
                                     <div id="faqCollapseOne" class="accordion-collapse collapse" aria-labelledby="faqHeadingOne" data-bs-parent="#faqAccordion">
                                         <div class="accordion-body faqAnswer font-sec">
-                                            Most homes benefit from a professional duct cleaning every 2–3 years, though this can vary based on your home's age, whether you have pets, recent renovations, and how often your HVAC system runs. Homes with heavy dust buildup, allergy concerns, or recent construction may need more frequent cleaning.
+                                            Air ducts should generally be inspected every few years, with cleaning recommended when there is visible dust buildup, debris, mold concerns, or other specific conditions. The right timing depends on your home and HVAC usage.
                                         </div>
                                     </div>
                                 </div>
@@ -371,7 +352,7 @@
                                 <div class="accordion-item faqItem">
                                     <h3 class="accordion-header" id="faqHeadingTwo">
                                         <button class="accordion-button faqButton collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapseTwo" aria-expanded="false" aria-controls="faqCollapseTwo">
-                                            <span class="faqQuestion font-pri">What's included in a full system inspection?</span>
+                                            <span class="faqQuestion font-pri">What’s included in a full system inspection?</span>
                                             <span class="faqIcon" aria-hidden="true">
                                                 <svg class="faqIconPlus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="#000"><path d="M224,128a8,8,0,0,1-8,8H136v80a8,8,0,0,1-16,0V136H40a8,8,0,0,1,0-16h80V40a8,8,0,0,1,16,0v80h80A8,8,0,0,1,224,128Z"></path></svg>
                                                 <svg class="faqIconMinus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 256 256" fill="#000"><path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128Z"></path></svg>
@@ -380,7 +361,7 @@
                                     </h3>
                                     <div id="faqCollapseTwo" class="accordion-collapse collapse" aria-labelledby="faqHeadingTwo" data-bs-parent="#faqAccordion">
                                         <div class="accordion-body faqAnswer font-sec">
-                                            A full system inspection covers accessible ductwork, supply and return vents, and the relevant heating and cooling components we can safely reach. We document visible buildup or concerns, confirm the scope of any recommended cleaning, and provide a clear summary of our findings along with honest recommendations for next steps.
+                                            Our inspection can include accessible ductwork, vents, furnace components, AC coils, and dryer vent areas, depending on the service requested. We’ll explain any findings and discuss recommended cleaning.
                                         </div>
                                     </div>
                                 </div>
@@ -397,7 +378,7 @@
                                     </h3>
                                     <div id="faqCollapseThree" class="accordion-collapse collapse" aria-labelledby="faqHeadingThree" data-bs-parent="#faqAccordion">
                                         <div class="accordion-body faqAnswer font-sec">
-                                            Most residential jobs take between 2 and 4 hours depending on the size of the home, the number of vents, and the amount of buildup. Dryer vent cleaning is typically much quicker, usually 30–60 minutes. Your technician will give you a time estimate before starting.
+                                            Cleaning time depends on the size of your property, the type of service, and the condition of the system. We’ll provide an estimated timeframe before starting the job.
                                         </div>
                                     </div>
                                 </div>
@@ -414,7 +395,7 @@
                                     </h3>
                                     <div id="faqCollapseFour" class="accordion-collapse collapse" aria-labelledby="faqHeadingFour" data-bs-parent="#faqAccordion">
                                         <div class="accordion-body faqAnswer font-sec">
-                                            We recommend being home for the initial inspection and the final walkthrough, so you can ask questions and see exactly what we've done. You don't need to be present the entire time — many customers step out during the cleaning itself. Just let us know your preference when scheduling.
+                                            We recommend having someone available to provide access to the property and discuss the service. Our team will explain the work and keep you informed throughout the appointment.
                                         </div>
                                     </div>
                                 </div>
@@ -430,50 +411,133 @@
     <footer>
         <div class="container-fluid bg-black pt-5 pb-3">
             <div class="container-lg wrapper">
-                <div class="row gy-5 justify-content-lg-between">
-                    <div class="col-12 col-lg-5">
-                        <div class="d-flex flex-column align-items-start justify-content-center">
-                            <div class="d-flex flex-row align-items-center justify-content-start gap-3 mb-4">
+                <div class="row gy-5 justify-content-lg-between align-items-center">
+
+                    <div class="col-12 col-xl-4">
+                        <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center">
+
+                            <div class="d-flex flex-row align-items-center justify-content-start gap-3 mb-3">
                                 <img src="assets/content/logo/brandmark.svg" alt="Sunshine Ducts logo" height="75px" width="auto">
                                 <h2 class="mb-0 font-pri fw-bold fs-4 text-white text-uppercase">Sunshine Ducts</h2>
                             </div>
-                            <p class="mb-4 font-sec text-white fs-5">Professional duct, vent, furnace, AC, and dryer vent cleaning services for homes and businesses across the USA. Cleaner air starts with a cleaner system.</p>
+
+                            <p class="mb-3 font-pri fw-semibold text-white fs-6">Professional Cleaning. Reliable Service. Better Living.</p>
+
+                            <p class="mb-4 font-sec text-white text-center text-xl-start fs-6">Sunshine Ducts provides professional air duct, dryer vent, furnace, AC coil, and chimney cleaning services for residential and commercial properties across the USA. Our focus is on quality workmanship, dependable service, and clear communication. We help keep your home systems clean and properly maintained.</p>
+
+                            <h3 class="mb-3 fs-6 font-pri text-white fw-bold">Follow Us</h3>
+
                             <div class="d-flex flex-row align-items-center justify-content-start gap-2">
-                                <a href="javascript:void(0)" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"></path></svg></a>
-                                <a href="javascript:void(0)" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"></path></svg></a>
-                                <a href="javascript:void(0)" aria-label="Pinterest"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256"><path d="M224,112c0,22.57-7.9,43.2-22.23,58.11C188.39,184,170.25,192,152,192c-17.88,0-29.82-5.86-37.43-12l-10.78,45.82A8,8,0,0,1,96,232a8.24,8.24,0,0,1-1.84-.21,8,8,0,0,1-6-9.62l32-136a8,8,0,0,1,15.58,3.66l-16.9,71.8C122,166,131.3,176,152,176c27.53,0,56-23.94,56-64A72,72,0,1,0,73.63,148a8,8,0,0,1-13.85,8A88,88,0,1,1,224,112Z"></path></svg></a>
-                                <a href="javascript:void(0)" aria-label="X (Twitter)"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256"><path d="M214.75,211.71l-62.6-98.38,61.77-67.95a8,8,0,0,0-11.84-10.76L143.24,99.34,102.75,35.71A8,8,0,0,0,96,32H48a8,8,0,0,0-6.75,12.3l62.6,98.37-61.77,68a8,8,0,1,0,11.84,10.76l58.84-64.72,40.49,63.63A8,8,0,0,0,160,224h48a8,8,0,0,0,6.75-12.29ZM164.39,208,62.57,48h29L193.43,208Z"></path></svg></a>
+
+                                <a href="javascript:void(0)" aria-label="Facebook">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256">
+                                        <path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"></path>
+                                    </svg>
+                                </a>
+
+                                <a href="javascript:void(0)" aria-label="Instagram">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256">
+                                        <path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80a40,40,0,0,1,40-40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"></path>
+                                    </svg>
+                                </a>
+
+                                <a href="javascript:void(0)" aria-label="Pinterest">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#cc3b02" viewBox="0 0 256 256">
+                                        <path d="M224,112c0,22.57-7.9,43.2-22.23,58.11C188.39,184,170.25,192,152,192c-17.88,0-29.82-5.86-37.43-12l-10.78,45.82A8,8,0,0,1,96,232a8.24,8.24,0,0,1-1.84-.21,8,8,0,0,1-6-9.62l32-136a8,8,0,0,1,15.58,3.66l-16.9,71.8C122,166,131.3,176,152,176c27.53,0,56-23.94,56-64A72,72,0,1,0,73.63,148a8,8,0,0,1-13.85,8A88,88,0,1,1,224,112Z"></path>
+                                    </svg>
+                                </a>
+
                             </div>
                         </div>
                     </div>
-                    <div class="col-12 col-lg-5">
-                        <div class="row align-items-start gy-5">
-                            <div class="col-12 col-lg-6">
-                                <div class="d-flex flex-column align-items-start justify-content-center">
+
+                    <div class="col-12 col-xl-7">
+                        <div class="row align-items-xl-start gy-5">
+
+                            <div class="col-12 col-sm-6 col-lg-3">
+                                <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center">
+
                                     <h3 class="mb-4 fs-5 font-pri text-white fw-bold">Quick Links</h3>
-                                    <div class="d-flex flex-column align-items-start justify-content-center gap-3">
+
+                                    <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center gap-3">
                                         <a href="index.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Home</a>
-                                        <a href="about.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">About</a>
-                                        <a href="services.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Services</a>
-                                        <a href="contact.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Contact</a>
+
+                                        <a href="about.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">About Us</a>
+
+                                        <a href="services.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Our Services</a>
+
+                                        <a href="states.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Service Areas</a>
+
+                                        <a href="contact.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Contact Us</a>
                                     </div>
+
                                 </div>
                             </div>
-                            <div class="col-12 col-lg-6">
-                                <div class="d-flex flex-column align-items-start justify-content-center">
-                                    <h3 class="mb-4 fs-5 font-pri text-white fw-bold">Contact</h3>
-                                    <div class="d-flex flex-column align-items-start justify-content-center gap-3">
-                                        <a href="tel:+18172257527" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">(817) 225-7527</a>
-                                        <a href="mailto:infosunshineducts@gmail.com" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">infosunshineducts@gmail.com</a>
+
+                            <div class="col-12 col-sm-6 col-lg-4">
+                                <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center">
+
+                                    <h3 class="mb-4 fs-5 font-pri text-white fw-bold">Our Services</h3>
+
+                                    <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center gap-3">
+                                        <a href="air-duct-cleaning.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Air Duct Cleaning</a>
+
+                                        <a href="dryer-vent-cleaning.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Dryer Vent Cleaning</a>
+
+                                        <a href="furnace-cleaning.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Furnace Cleaning</a>
+
+                                        <a href="ac-coil-cleaning.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">AC Coil Cleaning</a>
+
+                                        <a href="chimney-cleaning.html" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">Chimney Cleaning</a>
                                     </div>
+
                                 </div>
                             </div>
+
+                            <div class="col-12 col-lg-5">
+                                <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center">
+
+                                    <h3 class="mb-4 fs-5 font-pri text-white fw-bold">Contact Us</h3>
+
+                                    <div class="d-flex flex-column align-items-center align-items-xl-start justify-content-center gap-3">
+
+                                        <div class="d-flex flex-column align-items-center align-items-xl-start gap-1">
+                                            <span class="font-pri text-white fw-semibold fs-6">Phone:</span>
+                                            <a href="tel:+18172257527" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks">(817) 225-7527</a>
+                                        </div>
+
+                                        <div class="d-flex flex-column align-items-center align-items-xl-start gap-1 w-100">
+                                            <span class="font-pri text-white fw-semibold fs-6">Email:</span>
+                                            <a href="mailto:infosunshineducts@gmail.com" class="fs-6 text-decoration-none text-white opacity-75 font-sec footerLinks text-break">infosunshineducts@gmail.com</a>
+                                        </div>
+
+                                    </div>
+
+                                </div>
+                            </div>
+
                         </div>
                     </div>
+
                 </div>
             </div>
-            <div class="container-lg wrapper p-0">
-                <p class="border-top border-white border-1 pt-3 mt-3 mb-0 font-sec text-white fw-medium text-center">Copyright © 2026 <a href="index.html" class="text-decoration-none text-white footerLinks">Sunshine Ducts</a>. All Rights Reserved. Powered by <a href="https://vyrux.agency/" class="text-decoration-none text-white fw-bold footerLinks">Vyrux.</a></p>
+
+            <div class="container-lg wrapper">
+                <div class="border-top border-white border-1 pt-3 mt-5">
+
+                    <div class="d-flex flex-column flex-lg-row align-items-center justify-content-lg-between gap-2 text-center">
+
+                        <p class="mb-0 font-sec text-white fw-medium">
+                            &copy; 2026 <a href="index.html" class="text-decoration-none text-white footerLinks">Sunshine Ducts</a>. All Rights Reserved. Powered by <a href="http://vyrux.agency/" class="text-decoration-none text-white footerLinks">Vyrux</a>.
+                        </p>
+
+                        <p class="mb-0 font-sec text-white opacity-75">
+                            Professional Cleaning Services Across the USA.
+                        </p>
+
+                    </div>
+
+                </div>
             </div>
         </div>
     </footer>
@@ -486,6 +550,68 @@
 
     <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+
+    <!-- Small enhancement for the 50-state alphabetical list -->
+    
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script>
+(() => {
+  'use strict';
+  const fips = {"1": "AL", "2": "AK", "4": "AZ", "5": "AR", "6": "CA", "8": "CO", "9": "CT", "10": "DE", "12": "FL", "13": "GA", "15": "HI", "16": "ID", "17": "IL", "18": "IN", "19": "IA", "20": "KS", "21": "KY", "22": "LA", "23": "ME", "24": "MD", "25": "MA", "26": "MI", "27": "MN", "28": "MS", "29": "MO", "30": "MT", "31": "NE", "32": "NV", "33": "NH", "34": "NJ", "35": "NM", "36": "NY", "37": "NC", "38": "ND", "39": "OH", "40": "OK", "41": "OR", "42": "PA", "44": "RI", "45": "SC", "46": "SD", "47": "TN", "48": "TX", "49": "UT", "50": "VT", "51": "VA", "53": "WA", "54": "WV", "55": "WI", "56": "WY"};
+  const regions = {"AL": "Southeast", "AK": "West & Mountain", "AZ": "Southwest", "AR": "West & Mountain", "CA": "West & Mountain", "CO": "West & Mountain", "CT": "Northeast", "DE": "Southeast", "FL": "Southeast", "GA": "Southeast", "HI": "West & Mountain", "ID": "West & Mountain", "IL": "Midwest", "IN": "Midwest", "IA": "Midwest", "KS": "Midwest", "KY": "Southeast", "LA": "West & Mountain", "ME": "Northeast", "MD": "Southeast", "MA": "Northeast", "MI": "Midwest", "MN": "Midwest", "MS": "Southeast", "MO": "Midwest", "MT": "West & Mountain", "NE": "Midwest", "NV": "West & Mountain", "NH": "Northeast", "NJ": "Northeast", "NM": "Southwest", "NY": "Northeast", "NC": "Southeast", "ND": "Midwest", "OH": "Midwest", "OK": "Southwest", "OR": "West & Mountain", "PA": "Northeast", "RI": "Northeast", "SC": "Southeast", "SD": "Midwest", "TN": "Southeast", "TX": "Southwest", "UT": "West & Mountain", "VT": "Northeast", "VA": "Southeast", "WA": "West & Mountain", "WV": "Southeast", "WI": "Midwest", "WY": "West & Mountain"};
+  const names = {"AL": "Alabama", "AK": "Alaska", "AZ": "Arizona", "AR": "Arkansas", "CA": "California", "CO": "Colorado", "CT": "Connecticut", "DE": "Delaware", "FL": "Florida", "GA": "Georgia", "HI": "Hawaii", "ID": "Idaho", "IL": "Illinois", "IN": "Indiana", "IA": "Iowa", "KS": "Kansas", "KY": "Kentucky", "LA": "Louisiana", "ME": "Maine", "MD": "Maryland", "MA": "Massachusetts", "MI": "Michigan", "MN": "Minnesota", "MS": "Mississippi", "MO": "Missouri", "MT": "Montana", "NE": "Nebraska", "NV": "Nevada", "NH": "New Hampshire", "NJ": "New Jersey", "NM": "New Mexico", "NY": "New York", "NC": "North Carolina", "ND": "North Dakota", "OH": "Ohio", "OK": "Oklahoma", "OR": "Oregon", "PA": "Pennsylvania", "RI": "Rhode Island", "SC": "South Carolina", "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VT": "Vermont", "VA": "Virginia", "WA": "Washington", "WV": "West Virginia", "WI": "Wisconsin", "WY": "Wyoming"};
+  const list = [...document.querySelectorAll('#statesAlphabetList .stateListLink')];
+  const search = document.getElementById('stateSearch');
+  const status = document.getElementById('coverageGeoStatus');
+  const mount = document.getElementById('coverageGeoMap');
+  const selected = document.getElementById('coverageSelection');
+  let mapShapes = null;
+  function highlight(code) {
+    list.forEach(link => link.classList.toggle('is-highlighted', link.dataset.stateCode === code));
+    if (mapShapes) mapShapes.classed('is-selected', d => fips[+d.id] === code);
+    selected.textContent = names[code] + ' — ' + regions[code] + '. Contact us with your city and ZIP code to confirm availability.';
+  }
+  if (search) search.addEventListener('input', () => { const q = search.value.trim().toLowerCase();list.forEach(link => {link.hidden=!link.querySelector('span').textContent.toLowerCase().includes(q);}); });
+  document.querySelectorAll('#secFive .coverageRegionToggle').forEach(button => {
+    button.addEventListener('click', () => {
+      const pane = document.getElementById(button.getAttribute('aria-controls'));
+      const next = button.getAttribute('aria-expanded') !== 'true';
+      document.querySelectorAll('#secFive .coverageRegionToggle').forEach(other => {
+        other.setAttribute('aria-expanded', 'false');
+        document.getElementById(other.getAttribute('aria-controls')).hidden = true;
+      });
+      button.setAttribute('aria-expanded', String(next)); pane.hidden = !next;
+    });
+  });
+  document.querySelectorAll('#secFive [data-region-state]').forEach(link => link.addEventListener('click', () => { if(search){search.value='';list.forEach(item=>{item.hidden=false;});} highlight(link.dataset.regionState); }));
+  // Geometry is from the public us-atlas geographic dataset: real state boundaries, not a tile chart.
+  if (!window.d3 || !window.topojson) { status.textContent = 'Map could not load. You can still browse all 50 states below.'; return; }
+  fetch('https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json', {mode:'cors'})
+    .then(r => { if(!r.ok) throw new Error('Map data unavailable'); return r.json(); })
+    .then(topology => {
+      const features = topojson.feature(topology, topology.objects.states).features.filter(f => fips[+f.id]);
+      if(features.length !== 50) throw new Error('Incomplete state geometry');
+      const d3 = window.d3;
+      const width=1000, height=615;
+      const projection = d3.geoAlbersUsa().fitExtent([[26,26],[width-26,height-26]], {type:'FeatureCollection',features});
+      const path = d3.geoPath(projection);
+      const svg = d3.select(mount).append('svg').attr('viewBox','0 0 '+width+' '+height).attr('role','group').attr('aria-label','Geographical map of the fifty United States including Alaska and Hawaii');
+      mapShapes = svg.append('g').selectAll('path').data(features).enter().append('path')
+        .attr('class','state-shape').attr('d',path).attr('tabindex','0').attr('role','button')
+        .attr('aria-label',d=>names[fips[+d.id]]+', '+regions[fips[+d.id]]+'; select state')
+        .on('click', (event,d) => highlight(fips[+d.id]))
+        .on('keydown', (event,d) => {if(event.key==='Enter'||event.key===' '){event.preventDefault();highlight(fips[+d.id]);}});
+      mapShapes.append('title').text(d=>names[fips[+d.id]]);
+      const small = new Set(['RI','DE','CT','NJ','MA','MD','NH','VT','HI']);
+      const labels = features.filter(f=>!small.has(fips[+f.id])).map(f=>({code:fips[+f.id],p:path.centroid(f)})).filter(x=>Number.isFinite(x.p[0])&&Number.isFinite(x.p[1]));
+      svg.append('g').selectAll('text').data(labels).enter().append('text').attr('class','state-label').attr('x',d=>d.p[0]).attr('y',d=>d.p[1]).text(d=>d.code);
+      status.hidden=true;
+    })
+    .catch(() => {status.textContent='Interactive map could not load. The full alphabetical state list below is still available.';});
+})();
+</script>
 
     <!-- Website JS -->
     <script src="assets/js/script.js"></script>

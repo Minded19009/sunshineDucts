@@ -4,7 +4,7 @@
  * Requires PHP sessions + configured PHP mail() on the live host.
  * Uses a short-lived session CAPTCHA, honeypot and IP/session throttling.
  */
-$recipient = 'info@sunshineducts.com';
+$recipient = 'infosunshineducts@gmail.com';
 $fromAddress = 'info@sunshineducts.com';
 $fromName = 'Sunshine Ducts Website';
 
